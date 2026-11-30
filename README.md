@@ -15,9 +15,7 @@ git switch lab1-final
 git switch main
 
 Папка проекта
-Лабораторная 3
-cd /workspaces/-publications-test
-Лабораторная 4
+Лабораторная 3-4
 cd /workspaces/-publications-test
 ```
 
