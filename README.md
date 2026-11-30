@@ -13,7 +13,11 @@ cd /workspaces/-publications-test
 git switch lab1-final
 Лабораторная 2
 git switch main
+
+Папка проекта
 Лабораторная 3
+cd /workspaces/-publications-test
+Лабораторная 4
 cd /workspaces/-publications-test
 ```
 
@@ -27,7 +31,8 @@ uv sync
 uv run python main.py
 Лабороторная 3
 python main.py
-
+Лабораторная 4
+uv run python prepare.py
 ```
 
 ## Проверка оформления кода
