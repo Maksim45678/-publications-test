@@ -17,3 +17,4 @@ __pycache__/
 .env
 .hypothesis/
 data/output/*.parquet
+data/output/*.db

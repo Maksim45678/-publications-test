@@ -5,7 +5,9 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
+    "docxtpl>=0.20.2",
     "duckdb>=2.0.1",
+    "httpx>=0.29.0",
     "pandas>=3.0.6",
     "pandera>=0.36.0",
     "polars>=2.2.0",
@@ -13,6 +15,7 @@ dependencies = [
     "pydantic>=2.14.1",
     "rapidfuzz>=3.14.6",
     "scipy>=1.18.1",
+    "tenacity>=9.2.1",
 ]
 
 [dependency-groups]
@@ -21,6 +24,7 @@ dev = [
     "mypy>=2.4.0",
     "pandas-stubs>=3.1.0.261029",
     "pytest>=9.1.1",
+    "respx>=0.23.1",
     "ruff>=0.17.1",
     "scipy-stubs>=1.18.1.1",
 ]
@@ -34,3 +38,7 @@ extend-select = ["E", "W"]
 [tool.pytest.ini_options]
 pythonpath = ["."]
 testpaths = ["tests"]
+
+[[tool.mypy.overrides]]
+module = ["docxtpl"]
+ignore_missing_imports = true
