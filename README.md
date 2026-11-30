@@ -13,6 +13,8 @@ cd /workspaces/-publications-test
 git switch lab1-final
 Лабораторная 2
 git switch main
+Лабораторная 3
+cd /workspaces/-publications-test
 ```
 
 ## Запуск
@@ -23,6 +25,8 @@ uv run python main_lab1_backup.py
 uv sync
 Лабороторная 2
 uv run python main.py
+Лабороторная 3
+python main.py
 
 ```
 
@@ -40,3 +44,11 @@ uv run mypy src main.py
 uv run ruff format --check
 head -n 10 data/output/rejected.csv
 ```
+## Дополнительно
+
+```
+Лабороторная 3
+Активируй виртуальное окружение:
+source .venv/bin/activate
+Проверь активацию:
+python --version
