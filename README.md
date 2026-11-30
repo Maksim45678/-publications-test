@@ -31,6 +31,8 @@ uv run python main.py
 python main.py
 Лабораторная 4
 uv run python prepare.py
+Лабораторная 5
+uv run python -m checks.pw5_check
 ```
 
 ## Проверка оформления кода
