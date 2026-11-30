@@ -60,3 +60,31 @@ head -n 10 data/output/rejected.csv
 source .venv/bin/activate
 Проверь активацию:
 python --version
+```
+## Лабороторная 6
+
+```
+Активация проекта
+cd /workspaces/-publications-test
+git switch pw6
+source /workspaces/-publications-test/.venv/bin/activate
+
+Проверка окружение :
+python --version
+git branch --show-current
+
+Запуск сервера
+uv run python -m sandbox.mock_server
+
+Запуск лаб
+cd /workspaces/-publications-test
+source /workspaces/-publications-test/.venv/bin/activate
+
+Свертка
+uv run python report.py verify
+
+Свертка КЕШ
+uv run python report.py verify
+
+История запуска
+uv run python report.py history
