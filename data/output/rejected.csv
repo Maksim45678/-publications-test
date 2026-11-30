@@ -5,4 +5,4 @@ doi,reason
 12345,DOI: Input should be a valid string
 10.5555/pw2.0014,ISSN: Input should be a valid list
 ,DOI: Field required
-10.5555/pw2.0015,Publication: Название публикации не должно быть пустым
+10.5555/pw2.0015,Название публикации не должно быть пустым

@@ -1,4 +1,3 @@
-
 """Проверка критериев: решение по каждой публикации."""
 
 from datetime import date
@@ -43,17 +42,12 @@ def explain(
 
     if not rules.year_from <= year <= rules.year_to:
         period = f"{rules.year_from}–{rules.year_to}"
-        return (
-            f"год {year} вне отчётного периода {period}"
-        )
+        return f"год {year} вне отчётного периода {period}"
 
     if level is None:
         return "издание не найдено в справочнике"
 
-    return (
-        f"уровень издания У{level}, "
-        f"пороговый уровень У{rules.max_level}"
-    )
+    return f"уровень издания У{level}, пороговый уровень У{rules.max_level}"
 
 
 def decide_all(

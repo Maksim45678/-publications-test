@@ -1,4 +1,3 @@
-
 import pytest
 
 from src.criteria import Criteria

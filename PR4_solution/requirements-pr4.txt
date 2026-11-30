@@ -1,0 +1,6 @@
+pyarrow
+polars
+duckdb
+pandera
+pandas-stubs
+hypothesis

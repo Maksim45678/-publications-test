@@ -16,3 +16,4 @@ wheels/
 __pycache__/
 .env
 .hypothesis/
+data/output/*.parquet
