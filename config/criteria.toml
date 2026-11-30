@@ -20,3 +20,18 @@ level_1 = 60000
 level_2 = 30000
 person_cap = 100000
 fund = 600000
+
+# Правила сопоставления по названию издания
+[matching]
+auto_accept = 95
+manual_review = 85
+author_accept = 100
+author_review = 95
+
+# Словарь сокращений
+[matching.abbreviations]
+"вестн" = "вестник"
+"изв" = "известия"
+"тр" = "труды"
+"j" = "journal"
+"int" = "international"
