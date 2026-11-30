@@ -13,10 +13,13 @@ cd /workspaces/-publications-test
 git switch lab1-final
 Лабораторная 2
 git switch main
+Лабораторная 5
+git branch --show-current
 
 Папка проекта
 Лабораторная 3-4
 cd /workspaces/-publications-test
+
 ```
 
 ## Запуск
