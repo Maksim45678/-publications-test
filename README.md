@@ -62,7 +62,6 @@ source .venv/bin/activate
 python --version
 ```
 ## Лабороторная 6
-```
 Активация проекта
 cd /workspaces/-publications-test
 git switch pw6
