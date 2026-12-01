@@ -93,3 +93,35 @@ def load_bonus(path: Path) -> Bonus:
 def load_matching(path: Path) -> Matching:
     """Читает правила сопоставления по названию."""
     return Matching.model_validate(read_section(path, "matching"))
+
+
+class Api(BaseModel):
+    """Обращение к сервису метаданных публикаций."""
+
+    model_config = ConfigDict(strict=True, str_strip_whitespace=True)
+    base_url: str = Field(min_length=1)  # адрес сервиса
+    mailto: str = Field(min_length=3)  # адрес для связи с владельцем
+    timeout: float = Field(gt=0)  # наибольшее время ожидания ответа, с
+    attempts: int = Field(ge=1, le=10)  # наибольшее число попыток
+    backoff: float = Field(ge=0)  # задержка перед первым повтором, с
+    max_wait: float = Field(ge=0)  # наибольшая задержка, с
+    concurrency: int = Field(ge=1)  # наибольшее число запросов сразу
+
+
+class Memo(BaseModel):
+    """Реквизиты служебной записки на премирование."""
+
+    model_config = ConfigDict(strict=True, str_strip_whitespace=True)
+    recipient: str = Field(min_length=1)  # кому
+    sender: str = Field(min_length=1)  # от кого
+    signer: str = Field(min_length=1)  # должность подписывающего
+
+
+def load_api(path: Path) -> Api:
+    """Читает параметры обращения к сервису."""
+    return Api.model_validate(read_section(path, "api"))
+
+
+def load_memo(path: Path) -> Memo:
+    """Читает реквизиты служебной записки."""
+    return Memo.model_validate(read_section(path, "memo"))

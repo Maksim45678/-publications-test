@@ -35,3 +35,19 @@ author_review = 95
 "тр" = "труды"
 "j" = "journal"
 "int" = "international"
+
+# Сервис метаданных публикаций (учебный сервер-имитатор)
+[api]
+base_url = "http://127.0.0.1:8765"
+mailto = "asubp@example.org"
+timeout = 5.0
+attempts = 4
+backoff = 0.5
+max_wait = 4.0
+concurrency = 5
+
+# Служебная записка на премирование
+[memo]
+recipient = "Директору института ПИИТМ"
+sender = "заведующего кафедрой АСУБП"
+signer = "Заведующий кафедрой АСУБП"
