@@ -14,7 +14,9 @@ git switch lab1-final
 Лабораторная 2
 git switch main
 Лабораторная 5
-git branch --show-current
+git switch pw5
+проверка
+uv run pytest -q
 
 Папка проекта
 Лабораторная 3-4
@@ -61,6 +63,8 @@ source .venv/bin/activate
 Проверь активацию:
 python --version
 ```
+Сохранение файла
+git stash push -u -m "Save generated pw6 files" -- data/output/bonus_verified.csv data/output/review_service.csv
 ## Лабороторная 6
 Активация проекта
 cd /workspaces/-publications-test
